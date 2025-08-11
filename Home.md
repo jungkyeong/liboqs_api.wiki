@@ -17,10 +17,10 @@
 * sudo ninja install
 5. 라이브러리 경로 및 업데이트
 * sudo ldconfig
-6. 설치 확인 테스트
-_#include <oqs/oqs.h> _
-_#include <stdio.h> _
-_int main() { printf("liboqs version: %s\n", OQS_VERSION_TEXT); return 0; }_
+6. 설치 확인 테스트 (다음과 같이 c 파일 생성 후, 실행)
+#include <oqs/oqs.h> 
+#include <stdio.h> 
+int main() { printf("liboqs version: %s\n", OQS_VERSION_TEXT); return 0; }
 
 `gcc -o test test.c -loqs`
 
