@@ -15,6 +15,20 @@
 4. 컴파일 및 설치
 * ninja 
 * sudo ninja install
+
+4.1 
+* 만약 ninja를 실행하는 과정 중에서 오류가 발생하면 다음과 같이 실행 (openssl에서 미지원하도록 설정)
+* cd liboqs/build
+* rm -rf *  # 기존 빌드 파일 정리
+* cmake -GNinja \
+*     -DCMAKE_INSTALL_PREFIX=/usr/local \
+*     -DOQS_USE_OPENSSL=OFF \
+*     ..
+* ninja
+* sudo ninja install
+* 
+* liboqs는 openssl 3.0 이상에서 지원을 제공하는데 현재 참고하는 openssl 의 버전이 낮아서 발생하는 문제 
+
 5. 라이브러리 경로 및 업데이트
 * sudo ldconfig
 6. 설치 확인 테스트 (다음과 같이 c 파일 생성 후, 실행)
