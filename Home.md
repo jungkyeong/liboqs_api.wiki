@@ -41,6 +41,12 @@ int main() { printf("liboqs version: %s\n", OQS_VERSION_TEXT); return 0; }
 
 `gcc -o test test.c -loqs`
 
+### SO 파일 생성 (-DBUILD_SHARED_LIBS=ON 을 활성화 해야 함)
+* cd ~/liboqs/liboqs
+* mkdir -p build
+* cd build
+* cmake -DBUILD_SHARED_LIBS=ON ..
+* make
 
 ### Windows
 
